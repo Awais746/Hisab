@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "556767588098",
+    "project_id": "hisab-258b1",
+    "storage_bucket": "hisab-258b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556767588098:android:2af3f575cce8ff6dbf9c1b",
+        "android_client_info": {
+          "package_name": "com.example.expense_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBer3fSrRPr4c_O5V2T7fxGbMSqldmuNXQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
